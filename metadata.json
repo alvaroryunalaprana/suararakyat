@@ -1,0 +1,6 @@
+{
+  "name": "Suara Rakyat: Nusantara Campaign",
+  "description": "A retro 2D pixel-art political campaign action game set across Indonesia—run for Lurah, Mayor, Governor, and President.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
